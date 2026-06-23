@@ -10,6 +10,7 @@ public class InstagramApplication {
 
         SpringApplication.run(InstagramApplication.class, args);
         System.out.println("Hello");
+        String msg;
     }
 
 }
